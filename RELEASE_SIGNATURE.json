@@ -1,0 +1,8 @@
+{
+  "coin": "SHAME COIN",
+  "version": "4.0.1",
+  "developer_address": "Sf8wfXeRfLgB6yEXnAEFP94QDDgi22WFuS",
+  "public_key": "ffb5c9301907476d7cfe7a74d3e75d44fcfbea81f1d2775edd77d717683122a9",
+  "signature": "a2e3a4da78edac94f8253b3558a6720f315bfe11024fac0220c11753842f9d09cce3e603d44e2c0f989833f333cb8989434409d93fd7e1f03e98fee11e900100",
+  "checksums_sha256": "c7102f3f17d5fff06d4796836a8627b8c91a020714bc9f7386f8eb6ffe0661fe"
+}
